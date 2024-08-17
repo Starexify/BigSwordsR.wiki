@@ -1,4 +1,4 @@
-# Table of Contents
+# Wiki Content
 
 <details open>
 <summary>Big Swords R</summary>
