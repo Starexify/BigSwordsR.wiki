@@ -29,15 +29,14 @@
 
 ## Biomass
 <div>
-<div>
-Biomass Seed Crafting
+   <div>
+      Biomass Seed Crafting
+   </div>
+   <img src="https://github.com/Starexify/Starexify/blob/main/resources/BigSwordsR/biomass_seed.png?raw=true" alt="Biomass Seed Crafting" style="max-width: 100%; height: auto; border: 2px solid #ddd; padding: 10px;">
 </div>
-<img src="https://github.com/Starexify/Starexify/blob/main/resources/BigSwordsR/biomass_seed.png?raw=true" alt="Biomass Seed Crafting" style="max-width: 100%; height: auto; border: 2px solid #ddd; padding: 10px;">
-</div>
-
 <div>
-<div>
-Creep Ball Crafting
-</div>
-<img src="https://github.com/Starexify/Starexify/blob/main/resources/BigSwordsR/creep_ball.gif?raw=true" alt="Creep BallCrafting" style="max-width: 100%; height: auto; border: 2px solid #ddd; padding: 10px;">
+   <div>
+      Creep Ball Crafting
+   </div>
+   <img src="https://github.com/Starexify/Starexify/blob/main/resources/BigSwordsR/creep_ball.gif?raw=true" alt="Creep BallCrafting" style="max-width: 100%; height: auto; border: 2px solid #ddd; padding: 10px;">
 </div>
