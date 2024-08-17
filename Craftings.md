@@ -1,0 +1,16 @@
+# Craftings
+
+<table align="center" style="border-collapse: collapse; margin: 20px auto; width: 80%;">
+  <tr>
+    <td align="center" style="border: none; padding: 10px;">
+      <a href="#big_swords" style="text-decoration: none; color: #00A7E1; font-size: 1.2em; font-weight: bold; transition: color 0.3s ease;">
+        Big Swords
+      </a>
+    </td>
+  </tr>
+</table>
+
+## Big Swords
+
+
+## Glaives
