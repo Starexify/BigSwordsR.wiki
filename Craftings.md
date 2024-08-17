@@ -11,6 +11,6 @@
 </table>
 
 ## Big Swords
-
+![Big Swords Craftings](https://github.com/Starexify/Starexify/blob/main/resources/BigSwordsR/craftings_big_swords.png?raw=true)
 
 ## Glaives
