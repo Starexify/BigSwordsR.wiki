@@ -1,7 +1,9 @@
+<!-- Logo -->
 ![Big Swords R Wiki Logo](https://github.com/Starexify/Starexify/blob/main/resources/BigSwordsR/big_swords_r_logo_wiki.png?raw=true)
 
+<!-- Details Section -->
 <details open>
-  <summary><a href="https://github.com/Starexify/BigSwordsR/wiki">Big Swords R Wiki</a></summary>
+  <summary><a href="https://github.com/Starexify/BigSwordsR/wiki"><strong>Big Swords R Wiki</strong></a></summary>
   <ul>
     <li><a href="https://github.com/Starexify/BigSwordsR/wiki/Craftings">Craftings</a></li>
   </ul>
