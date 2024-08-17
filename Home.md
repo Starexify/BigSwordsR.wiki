@@ -1,2 +1,2 @@
-![Big Swords R Logo](https://github.com/Starexify/BigSwordsR/blob/main/src/main/resources/big_swords_r_logo.png?raw=true)
+![Big Swords R Wiki Logo](https://github.com/Starexify/Starexify/blob/main/resources/big_swords_r_logo_wiki.png?raw=true)
 
