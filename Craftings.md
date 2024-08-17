@@ -13,6 +13,11 @@
         Glaives
       </a>
     </td>
+    <td align="center" style="border: none; padding: 10px;">
+      <a href="#biomass" style="text-decoration: none; color: #00A7E1; font-size: 1.2em; font-weight: bold; transition: color 0.3s ease;">
+        Biomass
+      </a>
+    </td>
   </tr>
 </table>
 
@@ -21,3 +26,6 @@
 
 ## Glaives
 ![Glaives Craftings](https://github.com/Starexify/Starexify/blob/main/resources/BigSwordsR/craftings_glaives.png?raw=true)
+
+## Biomass
+![Biomass Seed Crafting](https://github.com/Starexify/Starexify/blob/main/resources/BigSwordsR/biomass_seed.png?raw=true)
