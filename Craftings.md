@@ -29,3 +29,5 @@
 
 ## Biomass
 ![Biomass Seed Crafting](https://github.com/Starexify/Starexify/blob/main/resources/BigSwordsR/biomass_seed.png?raw=true)
+
+![Creep Ball Crafting](https://github.com/Starexify/Starexify/blob/main/resources/BigSwordsR/creep_ball.gif?raw=true)
