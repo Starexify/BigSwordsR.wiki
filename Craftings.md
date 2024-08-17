@@ -1,5 +1,3 @@
-# Craftings
-
 <!-- Table of Contents -->
 <table align="center" style="border-collapse: collapse; margin: 20px auto; width: 80%;">
   <tr>
