@@ -3,6 +3,6 @@
 <details open>
 <summary>Big Swords R</summary>
 <ul>
-<li><a href="">Craftings</a></li>
+<li><a href="https://github.com/Starexify/BigSwordsR/wiki/Craftings">Craftings</a></li>
 <ul>
 </details>
