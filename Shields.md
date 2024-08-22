@@ -1,4 +1,4 @@
-## Wooden Shield
+## ![Wooden Shield](https://github.com/Starexify/Starexify/blob/main/resources/BigSwordsR/shields/wooden_shield.png?raw=true) Wooden Shield
 **Perk**: Arrow Catch
 - Has a 40% chance (70% if Gilded)
 
