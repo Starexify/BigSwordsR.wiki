@@ -5,6 +5,7 @@
 **Weakness**: Flammable
 - Fire damage deals 4 times more damage
 
+&nbsp;
 
 ## ![Stone Shield](https://github.com/Starexify/Starexify/blob/main/resources/BigSwordsR/shields/stone_shield.png?raw=true) Stone Shield 
 **Perk**: Fire Resistant
@@ -13,6 +14,7 @@
 **Weakness**: Shattered Defense
 - Shield fails to fully block explosions, meaning explosions deal damage to the holder
 
+&nbsp;
 
 ## ![Iron Shield](https://github.com/Starexify/Starexify/blob/main/resources/BigSwordsR/shields/iron_shield.png?raw=true) Iron Shield
 **Perk**: Explosion Resistant
@@ -21,6 +23,7 @@
 **Weakness**: Rusting
 - The shield decays if used underwater
 
+&nbsp;
 
 ## ![Diamond Shield](https://github.com/Starexify/Starexify/blob/main/resources/BigSwordsR/shields/diamond_shield.png?raw=true) Diamond Shield
 **Perk**: Counter Reflect
@@ -29,6 +32,7 @@
 **Weakness**: Reflective Impact
 - The reflected projectiles deal 2x more damage than normal
 
+&nbsp;
 
 ## ![Netherite Shield](https://github.com/Starexify/Starexify/blob/main/resources/BigSwordsR/shields/netherite_shield.png?raw=true) Netherite Shield
 **Perk**: Reflecting Guard
