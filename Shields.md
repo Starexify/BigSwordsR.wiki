@@ -3,13 +3,19 @@
 - Has a 40% chance (70% if Gilded)
 
 **Weakness**: Flammable
-- Fire damage deals 4 times more damage
+- Fire deals more damage to the shield
+<details>
+<summary>Extra Info</summary>
+- Fire Aspect I deals 3 times the blocked damage
+- Fire Aspect II deals 5 times the blocked damage
+- Fire Projectiles deal 4 times the blocked damage
+</details>
 
 &nbsp;
 
 ## ![Stone Shield](https://github.com/Starexify/Starexify/blob/main/resources/BigSwordsR/shields/stone_shield.png?raw=true) Stone Shield 
 **Perk**: Fire Resistant
-- Fire deals 0 damage to shield (besides Fire Aspect)
+- Fire deals 0 damage to shield (Projectiles/FireAspect)
 
 **Weakness**: Shattered Defense
 - Shield fails to fully block explosions, meaning explosions deal damage to the holder
