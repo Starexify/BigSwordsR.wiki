@@ -39,7 +39,7 @@
 ![Scythes Craftings](https://github.com/Starexify/Starexify/blob/main/resources/BigSwordsR/craftings_scythe.png?raw=true)
 
 ## Shields
-![Shields Craftings](https://github.com/Starexify/Starexify/blob/main/resources/BigSwordsR/craftings_shields.png?raw=true)
+![Shields Craftings](https://github.com/Starexify/Starexify/blob/main/resources/BigSwordsR/craftings_shields_v1.png?raw=true)
 
 ## Biomass
 <div>
