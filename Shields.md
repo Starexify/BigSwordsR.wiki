@@ -97,7 +97,7 @@
 
 ## ![Patchwork Shield](https://github.com/Starexify/Starexify/blob/main/resources/BigSwordsR/shields/patchwork_shield.png?raw=true) Patchwork Shield
 **Perk**: Necrotic Weakness
-- 25% chance to give Weakness I (II if Gilded) to the attacker
+- 25% (50% if Gilded) chance to give Weakness I to the attacker
 
 **Weakness**: Rotten Defense
 - 50% (25% if Gilded) chance for failing the block
