@@ -16,6 +16,11 @@
         Scythes
       </a>
     </td>
+<td align="center" style="border: none; padding: 10px;">
+      <a href="#shields" style="text-decoration: none; color: #00A7E1; font-size: 1.2em; font-weight: bold; transition: color 0.3s ease;">
+        Shields
+      </a>
+    </td>
     <td align="center" style="border: none; padding: 10px;">
       <a href="#biomass" style="text-decoration: none; color: #00A7E1; font-size: 1.2em; font-weight: bold; transition: color 0.3s ease;">
         Biomass
@@ -31,7 +36,10 @@
 ![Glaives Craftings](https://github.com/Starexify/Starexify/blob/main/resources/BigSwordsR/craftings_glaives.png?raw=true)
 
 ## Scythes
-![Scythes Craftings](https://github.com/user-attachments/assets/a73d53e7-6693-4fc8-b1f8-4db26225b609)
+![Scythes Craftings](https://github.com/Starexify/Starexify/blob/main/resources/BigSwordsR/craftings_scythe.png?raw=true)
+
+## Shields
+![Shields Craftings](https://github.com/Starexify/Starexify/blob/main/resources/BigSwordsR/craftings_shields.png?raw=true)
 
 ## Biomass
 <div>
