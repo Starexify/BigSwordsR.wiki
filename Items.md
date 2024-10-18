@@ -1,5 +1,5 @@
 ## ![Soul](https://github.com/Starexify/Starexify/blob/main/resources/BigSwordsR/items/soul.gif?raw=true) Soul
-- can be obtained via Soul Stealer (see <a href="https://github.com/Starexify/BigSwordsR/wiki/Enchantments">Enchantments</a> for chances)
+- can be obtained via Soul Stealer (see <a href="https://github.com/Starexify/BigSwordsR/wiki/Enchantments#soul-stealer">Enchantments</a> for chances)
 - using 4 souls around an Iron Ingot you can craft one Livingmetal Ingot
 
 ## Weapons
