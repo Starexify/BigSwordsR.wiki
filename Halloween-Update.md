@@ -1,0 +1,2 @@
+## ![Soul Reaper](https://github.com/Starexify/Starexify/blob/main/resources/BigSwordsR/items/soul_reaper.png?raw=true) Soul Reaper
+- can be obtained only during Halloween (31. October), so go out and hunt those Skeletons !
