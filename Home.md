@@ -13,5 +13,10 @@
     <li><a href="https://github.com/Starexify/BigSwordsR/wiki/Craftings">Craftings</a></li>
     <li><a href="https://github.com/Starexify/BigSwordsR/wiki/Biomass-Farming">Biomass Farming</a></li>
     <li><a href="https://github.com/Starexify/BigSwordsR/wiki/Enchantments">Enchantments</a></li>
+    <li> Events
+      <ul>
+        <li><a href="https://github.com/Starexify/BigSwordsR/wiki/Halloween-Update">HALLOWEEN</a></li>
+      </ul>
+    </li>
   </ul>
 </details>
