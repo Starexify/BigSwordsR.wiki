@@ -27,7 +27,7 @@
 - Explosions deal 50% (100% if Gilded) less damage to the shield
 
 **Weakness**: Rusting
-- The shield decays if used underwater
+- The shield decays if held underwater
 
 &nbsp;
 
