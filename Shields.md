@@ -88,7 +88,7 @@
 ## ![Skull Shield](https://github.com/Starexify/Starexify/blob/main/resources/BigSwordsR/shields/skull_shield.png?raw=true) Quartz Shield
 **Perk**: Skull Shield
 **Perk**: Fear
-- 15% (25% if Gilded) chance to change the attackers target to the closest enemy
+- 15% (25% if Gilded) chance to change the attackers target to the closest target
 
 **Weakness**: Brittle Bones
 - 35% (15% if Gilded) blocking receive x3 damage
