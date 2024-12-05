@@ -21,11 +21,6 @@
         Shields
       </a>
     </td>
-    <td align="center" style="border: none; padding: 10px;">
-      <a href="#biomass" style="text-decoration: none; color: #00A7E1; font-size: 1.2em; font-weight: bold; transition: color 0.3s ease;">
-        (Old) Biomass
-      </a>
-    </td>
   </tr>
 </table>
 
