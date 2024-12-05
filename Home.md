@@ -8,6 +8,7 @@
     <li><a href="https://github.com/Starexify/BigSwordsR/wiki/Items">Items</a>
       <ul>
         <li><a href="https://github.com/Starexify/BigSwordsR/wiki/Shields">Shields</a></li>
+        <li><a href="https://github.com/Starexify/BigSwordsR/wiki/Blood-Vial">Blood Vial</a></li>
       </ul>
     </li>
     <li><a href="https://github.com/Starexify/BigSwordsR/wiki/Craftings">Craftings</a></li>
